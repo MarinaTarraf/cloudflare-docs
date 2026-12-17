@@ -9,6 +9,7 @@
 /images/polish/compression-and-format-selection/ /images/polish/configure-polish/ 301
 /images/polish/cf-polished-statuses/ /images/polish/troubleshooting-polish/ 301
 
+/security-center/get-started/ /security/security-insights/how-it-works/ 301
 /workers/observability/exporting-opentelemetry-data/ /observability/export/opentelemetry/ 301
 /workers/observability/exporting-opentelemetry-data/honeycomb/ /observability/export/opentelemetry/honeycomb/ 301
 /workers/observability/exporting-opentelemetry-data/grafana-cloud/ /observability/export/opentelemetry/grafana-cloud/ 301
@@ -69,8 +70,10 @@
 # Privacy Proxy
 /privacy-proxy/reference/observability/ /privacy-proxy/reference/metrics/opentelemetry/ 301
 
-# Cloudflare OHTTP Relay (formerly Privacy Gateway)
-/privacy-gateway/ /ohttp-relay/ 301
+# Cloudflare OHTTP (formerly Privacy Gateway, OHTTP Gateway, OHTTP Relay)
+/privacy-gateway/ /ohttp/relay/ 301
+/ohttp-gateway/ /ohttp/gateway/ 301
+/ohttp-relay/ /ohttp/relay/ 301
 
 # billing restructure
 /billing/create-billing-profile/ /billing/get-started/create-billing-profile/ 301
@@ -1939,6 +1942,7 @@
 /spectrum/getting-started/getting-started/ /spectrum/get-started/ 301
 /spectrum/getting-started/proxy-protocol/ /spectrum/how-to/enable-proxy-protocol/ 301
 /spectrum/how-to/cname-origins/ /spectrum/get-started/#create-a-spectrum-application-using-a-cname-record 301
+/spectrum/how-to/route-tcp-traffic-to-a-worker/ /spectrum/how-to/route-traffic-to-a-worker/ 301
 # speed
 /fundamentals/speed/ /speed/ 301
 /fundamentals/network/ /fundamentals/ 301
@@ -3137,8 +3141,10 @@
 /agents/think/* /agents/harnesses/think/:splat 301
 # ============================================================================
 
-# Cloudflare OHTTP Relay (formerly Privacy Gateway)
-/privacy-gateway/* /ohttp-relay/:splat 301
+# Cloudflare OHTTP (formerly Privacy Gateway, OHTTP Gateway, OHTTP Relay)
+/privacy-gateway/* /ohttp/relay/:splat 301
+/ohttp-gateway/* /ohttp/gateway/:splat 301
+/ohttp-relay/* /ohttp/relay/:splat 301
 
 # Agent Skills legacy discovery path
 /.well-known/skills/* /.well-known/agent-skills/:splat 301
